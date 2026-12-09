@@ -1,4 +1,4 @@
-[전체 목차](../README.md) · 다음 주차
+[전체 목차](../README.md) · [2주차 →](../week02/README.md)
 
 # 1주차 · The Last Circle · 게임 흐름과 사운드
 

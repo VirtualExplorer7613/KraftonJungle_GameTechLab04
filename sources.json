@@ -1,0 +1,1071 @@
+{
+  "schema_version": 1,
+  "assessed_on": "2026-12-09",
+  "author": "VirtualExplorer7613",
+  "scope": "Selected author commits and static source inspection; not an exhaustive implementation or runtime verification",
+  "sources": [
+    {
+      "week": 1,
+      "repository": "JungleTechLabWeek1CLK/TheLastCircle",
+      "head": "db6ab588a3fe24d8ca1311304a59d2a00d0efd00",
+      "branch": "main",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "3e71dbb497af16dc537d565f94a323a37691d2d4",
+          "title": "update: Apply Object Pooling",
+          "files": [
+            "TheLastCircle/Week0/GameManager.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "16ae646b59f06bcc69503ab42a97adbab53415f8",
+          "title": "feat: Add SoundManager",
+          "files": [
+            "TheLastCircle/Week0/SoundManager.cpp",
+            "TheLastCircle/Week0/SoundManager.h",
+            "TheLastCircle/Week0/WavManager.cpp",
+            "TheLastCircle/Week0/WavManager.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "837a822479a04aa0979fc8dc7d318445c1d0c2f2",
+          "title": "feat: Add UpgradeUI",
+          "files": [
+            "TheLastCircle/Week0/GameUI.cpp",
+            "TheLastCircle/Week0/imgui.ini"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/JungleTechLabWeek1CLK/TheLastCircle",
+      "reference_url": "https://github.com/JungleTechLabWeek1CLK/TheLastCircle/tree/db6ab588a3fe24d8ca1311304a59d2a00d0efd00",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 2,
+      "repository": "rlawhdrhs/Week2_Engine",
+      "head": "693ecd7e3a1946055327f52d9a6a3bc99a4e26cc",
+      "branch": "development",
+      "private": true,
+      "evidence": [
+        {
+          "sha": "5b1dd1b6da9f4e4e81880eb5b509332d7ce341ca",
+          "title": "feat: Add FScene & FSceneManager",
+          "files": [
+            "Core/Serialization/FScene.cpp",
+            "Core/Serialization/FSceneLoader.cpp",
+            "Core/Serialization/FSceneSaver.cpp"
+          ],
+          "scope": "browser_diff"
+        },
+        {
+          "sha": "f8e298a4e6dbb435b96cae08e1f89f6d84958025",
+          "title": "feat: Add Property Window",
+          "files": [
+            "UI/FEditorController.cpp",
+            "UI/FEditorState.h",
+            "UI/FEditorUI.cpp"
+          ],
+          "scope": "browser_diff"
+        },
+        {
+          "sha": "d404d02f75d5232d3242d8fed7dd804f0a18944b",
+          "title": "feat: Add FObjectFactory",
+          "files": [],
+          "scope": "browser_commit_list"
+        }
+      ],
+      "url": "https://github.com/rlawhdrhs/Week2_Engine",
+      "reference_url": "https://github.com/rlawhdrhs/Week2_Engine/tree/693ecd7e3a1946055327f52d9a6a3bc99a4e26cc",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 3,
+      "repository": "ksang9609/week3",
+      "head": "787851c6f1e6a9f1536774fd0e6106977c5be853",
+      "branch": "main",
+      "private": true,
+      "evidence": [
+        {
+          "sha": "901db3f892cca26099fb3764ee3acc8f88d07dc9",
+          "title": "feat: 한글 적용 완료",
+          "files": [
+            "EngineApp/App/LaunchEngineLoop.cpp",
+            "EngineLib/Engine/Actor.cpp",
+            "EngineLib/Engine/Components/NameComponent.cpp",
+            "EngineLib/Engine/Components/NameComponent.h",
+            "EngineLib/EngineLib.vcxproj",
+            "EngineLib/EngineLib.vcxproj.filters",
+            "EngineLib/Rendering/FontResource.cpp",
+            "EngineLib/Rendering/FontResource.h",
+            "EngineLib/Rendering/GraphicsManager.cpp",
+            "EngineLib/Rendering/Renderer.cpp",
+            "EngineLib/Rendering/Renderer.h",
+            "EngineLib/Rendering/TextMesh.cpp",
+            "EngineLib/ShaderFontMSDF.hlsl"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "9601be0cbc88e0f8d56e64e54b5afd9d34e6e52f",
+          "title": "feat: cube instancing",
+          "files": [
+            "EngineLib/Core/Object/ObjectFactory.cpp",
+            "EngineLib/Rendering/GraphicsManager.cpp",
+            "EngineLib/Rendering/GraphicsManager.h",
+            "EngineLib/Rendering/Renderer.cpp",
+            "EngineLib/Rendering/Renderer.h",
+            "EngineLib/Shaders/ShaderW0.hlsl"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "424043a1b3a62418b30543dc766548a6e9f67531",
+          "title": "feat: Add index buffer for font",
+          "files": [
+            "Week3/Renderer.cpp",
+            "Week3/Renderer.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/ksang9609/week3",
+      "reference_url": "https://github.com/ksang9609/week3/tree/787851c6f1e6a9f1536774fd0e6106977c5be853",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 4,
+      "repository": "HyeokJo/Week04",
+      "head": "297315fd08f90791b8c5f65a0a23869c69bb9642",
+      "branch": "master",
+      "private": false,
+      "evidence": [],
+      "url": "https://github.com/HyeokJo/Week04",
+      "reference_url": "https://github.com/HyeokJo/Week04/tree/297315fd08f90791b8c5f65a0a23869c69bb9642",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "reference_only"
+    },
+    {
+      "week": 4,
+      "repository": "wewe231223/Macaw",
+      "head": "680fbc6007283c76f5450635bceb5aa6e156c466",
+      "branch": "master",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "680fbc6007283c76f5450635bceb5aa6e156c466",
+          "title": "apply iterator on controlPanel",
+          "files": [
+            "Render/Panel/FControlPanel.cpp",
+            "TObjectIterator.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "79b5878ec5bf3655efebbe628ac135bd5d542ca8",
+          "title": "feat: Add Save Last Viewport Settings",
+          "files": [
+            "Macaw.cpp",
+            "Render/EditorView/FViewportPresetLayout.cpp",
+            "Render/EditorView/FViewportPresetLayout.h",
+            "Render/Panel/FViewportHostWindow.cpp",
+            "Render/Panel/FViewportHostWindow.h",
+            "Serialize/FEditorSettings.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "8c6e6426e5929693fe15019232e5f46a202a28b7",
+          "title": "fix: Move iterator",
+          "files": [
+            "Core/Base/UObject.h",
+            "Core/Base/UObjectSystem.cpp",
+            "TObjectIterator.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "reference_note": "Week4 historical author commit; current repository continues beyond Week4",
+      "url": "https://github.com/wewe231223/Macaw",
+      "reference_url": "https://github.com/wewe231223/Macaw/tree/680fbc6007283c76f5450635bceb5aa6e156c466",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 5,
+      "repository": "ppika-chu/gametech_week5_team4",
+      "head": "24e5dfb33df3c3c9636a13dd90865b659cd17c4c",
+      "branch": "main",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "b7e95112f87e89595c42d29939b3eec1aa33e54b",
+          "title": "update: operator*, rotate SIMD 적용",
+          "files": [
+            "week5_team4-main/WEEK5TEAM4/Matrix.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "8519d97a4cd31448369fd7f199658415cfe7affb",
+          "title": "feat: SIMD Inverse",
+          "files": [
+            "week5_team4-main/WEEK5TEAM4/Matrix.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "d2bfc1dca5bcd654bbf857049e39c81b8dbc192a",
+          "title": "update: Frustum SIMD 개선",
+          "files": [
+            "week5_team4-main/WEEK5TEAM4/EngineMathLibrary.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/ppika-chu/gametech_week5_team4",
+      "reference_url": "https://github.com/ppika-chu/gametech_week5_team4/tree/24e5dfb33df3c3c9636a13dd90865b659cd17c4c",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 6,
+      "repository": "PortalCube/Week6_Team8_Oiiaii",
+      "head": "cfdbae19cdab50840b3247cd2d0c399d3b0b5d09",
+      "branch": "main",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "10f3b2aa7da0e9a153206ed8260ac6642755ac85",
+          "title": "feat(editor): PIE 뷰포트 커서 캡처 및 해제 기능 추가",
+          "files": [
+            "Source/Editor/EditorViewport/SEditorViewport.h",
+            "Source/Editor/Engine/UEditorEngine.cpp",
+            "Source/Editor/UI/Imgui/FImguiEditorViewportWindow.cpp",
+            "Source/Editor/UI/Imgui/FImguiEditorViewportWindow.h",
+            "Source/Runtime/ApplicationCore/FWindow.cpp",
+            "Source/Runtime/Engine/FGameViewportClient.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "f78135b75b1921d9b95bce2639b3f6c7ce336225",
+          "title": "feat(pie): 게임 뷰포트 연결 및 재생·일시정지·종료 제어 추가",
+          "files": [
+            "Source/Editor/Core/EditorConstant.h",
+            "Source/Editor/Core/FEditor.cpp",
+            "Source/Editor/Core/FEditor.h",
+            "Source/Editor/EditorViewport/SEditorViewport.cpp",
+            "Source/Editor/EditorViewport/SEditorViewport.h",
+            "Source/Editor/Engine/UEditorEngine.cpp",
+            "Source/Editor/PlayInEditor/FPlayInEditorManager.cpp",
+            "Source/Editor/PlayInEditor/FPlayInEditorManager.h",
+            "Source/Editor/PlayInEditor/PlayInEditorDataTypes.h",
+            "Source/Editor/UI/Imgui/FImguiControlPanelWindow.cpp",
+            "Source/Editor/UI/Imgui/FImguiEditorViewportWindow.cpp",
+            "Source/Editor/UI/Imgui/FImguiToolBar.cpp",
+            "Source/Runtime/Engine/FGameViewportClient.cpp",
+            "Source/Runtime/Engine/FGameViewportClient.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "7193eaeb64a85ed56d4bd86e563443e16dbb944d",
+          "title": "feat(pie): PIE Manager 초기 구조 및 시작 요청 처리 추가",
+          "files": [
+            "FPlayInEditorManager.cpp",
+            "FPlayInEditorManager.h",
+            "PlayInEditorDataTypes.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/PortalCube/Week6_Team8_Oiiaii",
+      "reference_url": "https://github.com/PortalCube/Week6_Team8_Oiiaii/tree/cfdbae19cdab50840b3247cd2d0c399d3b0b5d09",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 7,
+      "repository": "VirtualExplorer7613/Techlab4_Week07_Team2",
+      "head": "c4bc5f077aef3a8e1bcf3b43c1045b4136a6e0e4",
+      "branch": "master",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "70f135b71786fbf6f44ccd71cd47ddfebbdda1aa",
+          "title": "feat: Normal Mapping 구현",
+          "files": [
+            "Resources/Shader/UberLit.hlsl",
+            "Source/Editor/Details/DetailsPanel.cpp",
+            "Source/Runtime/Asset/AssetManager.cpp",
+            "Source/Runtime/Asset/ObjImporter/ObjImporter.cpp",
+            "Source/Runtime/Asset/ObjImporter/ObjInfo.h",
+            "Source/Runtime/Asset/ObjImporter/StaticMeshBake.cpp",
+            "Source/Runtime/Render/Material.cpp",
+            "Source/Runtime/Render/Material.h",
+            "Source/Runtime/Render/RenderCommand.cpp",
+            "Source/Runtime/Render/Renderer.cpp",
+            "Source/Runtime/Render/StaticMeshData.cpp",
+            "Source/Runtime/Render/StaticMeshData.h",
+            "Source/Runtime/Render/Vertex.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "284f755d8ecf22b6a9233a3ac16dd93f83279849",
+          "title": "fix: Shader Register 중복 수정",
+          "files": [
+            "Resources/Shader/UberLit.hlsl",
+            "Source/Runtime/Render/Renderer.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "15ff175247ffbd0b845abfc218b09419d5735132",
+          "title": "update: Detail Panel에 Normal Strength 추가",
+          "files": [
+            "Source/Editor/Details/DetailsPanel.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/VirtualExplorer7613/Techlab4_Week07_Team2",
+      "reference_url": "https://github.com/VirtualExplorer7613/Techlab4_Week07_Team2/tree/c4bc5f077aef3a8e1bcf3b43c1045b4136a6e0e4",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 8,
+      "repository": "VirtualExplorer7613/Techlab4_Week08_Team6",
+      "head": "0401f068021133e8880ae1a397646ed7863347b1",
+      "branch": "main",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "f06dc1dce5c3881880aadd2c49e05f7b7d252a56",
+          "title": "feat(shadow): CSM 경계 블렌딩 추가",
+          "files": [
+            "Resources/Shader/UberLit.hlsl",
+            "Source/Editor/HitoriEd/EditorEngine.cpp",
+            "Source/Runtime/Render/Renderer.cpp",
+            "Source/Runtime/Render/Renderer.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "ca2cd2d43d9345708da2809fcc7222f73048fde2",
+          "title": "update(shadow): CSM Cascade별 BVH 컬링 적용",
+          "files": [
+            "Source/Editor/HitoriEd/EditorEngine.cpp",
+            "Source/Runtime/Render/Renderer.cpp",
+            "Source/Runtime/Render/Renderer.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "19c2211da8364e7a0f1b70f35c6afe7d876d3212",
+          "title": "fix(shadow): CSM bias를 월드 거리 기준으로 보정",
+          "files": [
+            "Resources/Shader/UberLit.hlsl",
+            "Source/Runtime/Render/Renderer.cpp",
+            "Source/Runtime/Render/Renderer.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "2e9049121d9fc522e6dbd7fec35d609649898e40",
+          "title": "feat(stats): stat shadow 진단 통계 확장 및 프레임 집계 오류 수정",
+          "files": [
+            "Source/Editor/HitoriEd/EditorEngine.cpp",
+            "Source/Editor/Viewports/ViewportsPanel.cpp",
+            "Source/Runtime/Core/Stats/LightweightStats.h",
+            "Source/Runtime/Core/Stats/ShadowStats.h",
+            "Source/Runtime/Render/Renderer.cpp",
+            "Source/Runtime/Render/Renderer.h",
+            "Source/Runtime/Render/Shadow/CascadeShadowMaps.h",
+            "Source/Runtime/Render/Shadow/ShadowRenderer.cpp",
+            "Source/Runtime/Render/Shadow/ShadowRenderer.h",
+            "Tests/ShadowRenderingStatsTests.cpp",
+            "Tests/ShadowStats.md",
+            "Tests/ShadowStatsTests.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/VirtualExplorer7613/Techlab4_Week08_Team6",
+      "reference_url": "https://github.com/VirtualExplorer7613/Techlab4_Week08_Team6/tree/0401f068021133e8880ae1a397646ed7863347b1",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 9,
+      "repository": "Kimyoungkyun-jg/week9team4",
+      "head": "d2640944e858a02cff0cdc5ef04899802227e93c",
+      "branch": "main",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "3dfd328a7030ff2590ab3b4a4d0024cf0e70600c",
+          "title": "feat: PlayerCameraManager 기반 카메라 시점 계산 및 뷰포트 연동",
+          "files": [
+            "Source/Runtime/Camera/CameraComponent.cpp",
+            "Source/Runtime/Camera/CameraComponent.h",
+            "Source/Runtime/Camera/PlayerCameraManager.cpp",
+            "Source/Runtime/Camera/PlayerCameraManager.h",
+            "Source/Runtime/CameraTypes.h",
+            "Source/Runtime/Engine/GameViewportClient.cpp",
+            "Source/Runtime/Engine/GameViewportClient.h",
+            "Source/Runtime/Engine/World.cpp",
+            "Source/Runtime/GameFramework/Actor.cpp",
+            "Source/Runtime/GameFramework/Actor.h",
+            "Source/Runtime/GameFramework/PlayerController.cpp",
+            "Source/Runtime/GameFramework/PlayerController.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "54f2413ec9bf4db9998a03abc488c9fbe38f80ce",
+          "title": "feat: 사인파·펄린 노이즈 기반 Camera Shake 구현",
+          "files": [
+            "Source/Runtime/Camera/CameraModifier_CameraShake.cpp",
+            "Source/Runtime/Camera/CameraModifier_CameraShake.h",
+            "Source/Runtime/Camera/CameraShake.cpp",
+            "Source/Runtime/Camera/CameraShake.h",
+            "Source/Runtime/Camera/PlayerCameraManager.cpp",
+            "Source/Runtime/Camera/PlayerCameraManager.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "f7a4203a7acd31658f9208e76f221db82d7c5d26",
+          "title": "feat: 사운드 시스템 구현 및 게임 효과음 연동",
+          "files": [
+            "README.md",
+            "Setup/AudioDependency.ps1",
+            "Setup/SetupTeam.ps1",
+            "Source/Game/GameActor/CoinActor.cpp",
+            "Source/Game/GameActor/PacmanGameMode.cpp",
+            "Source/Game/GameActor/PlayerPawn.cpp",
+            "Source/Game/GameActor/PlayerPawn.h",
+            "Source/Runtime/Audio/FootstepCadence.h",
+            "Source/Runtime/Audio/README.md",
+            "Source/Runtime/Audio/SoundManager.cpp",
+            "Source/Runtime/Audio/SoundManager.h",
+            "Source/Runtime/Engine/Engine.cpp",
+            "Source/Runtime/Engine/Engine.h",
+            "Source/Runtime/Engine/GameInstance.cpp",
+            "Source/Runtime/Engine/GameInstance.h",
+            "Source/Runtime/Engine/World.cpp",
+            "Source/Runtime/Engine/World.h",
+            "Source/Runtime/GameFramework/PlayerController.cpp",
+            "Source/Runtime/Launch/LaunchEngineLoop.cpp",
+            "Tests/AudioTests.cpp",
+            "Tests/Run-AudioTests.ps1",
+            "Tests/Test-AudioDependency.ps1",
+            "premake5.lua"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "f7758a70d02d1e9b3be5533bdfbbc72ce1b5ae7c",
+          "title": "fix(delegate): 멀티캐스트 콜백 복사 제거 및 엔트리 주소 안정화",
+          "files": [
+            "Source/Runtime/Core/Delegates/Delegate.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/Kimyoungkyun-jg/week9team4",
+      "reference_url": "https://github.com/Kimyoungkyun-jg/week9team4/tree/d2640944e858a02cff0cdc5ef04899802227e93c",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 10,
+      "repository": "dlrudgh07/Week10_team9",
+      "head": "0a589f44546b949b927726637d3b3370d2de7d9e",
+      "branch": "main",
+      "private": true,
+      "evidence": [
+        {
+          "sha": "106a112e778bec56a79afc6b6385dfccac8f480a",
+          "title": "build: FBX SDK 빌드 설정 추가",
+          "files": [
+            "premake5.lua"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "c0424178b6e64d393dc63448f827f1087239e4ed",
+          "title": "feat: FBX 스켈레톤 임포터 및 에디터 로드 UI 추가",
+          "files": [
+            "Source/Editor/EditorControls/EditorControlsPanel.cpp",
+            "Source/Editor/EditorControls/EditorControlsPanel.h",
+            "Source/Editor/HitoriEd/EditorEngine.cpp",
+            "Source/Editor/HitoriEd/EditorFileUtils.cpp",
+            "Source/Editor/HitoriEd/EditorFileUtils.h",
+            "Source/Runtime/Asset/FbxImporter/FbxImporter.cpp"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "a2c36e80aeb8bebda65e1778c51f48837784b0f8",
+          "title": "feat: FBX static mesh import 및 에셋 등록 기능 추가(임시)",
+          "files": [
+            "Source/Runtime/Asset/AssetManager.cpp",
+            "Source/Runtime/Asset/AssetManager.h",
+            "Source/Runtime/Asset/FbxImporter/FbxImporter.cpp",
+            "Source/Runtime/Asset/FbxImporter/FbxImporter.h"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "375c6660d86873f84fccd2aca7c4a40e0ce33121",
+          "title": "feat: 중복 정점 계산",
+          "files": [
+            "Source/Runtime/Asset/FbxImporter/FbxImporter.cpp"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "a46741e2a6ad63de78b65c937ff18dab5f589ebe",
+          "title": "feat: FBX Skin 기반 임포트 분기 및 SkeletalMesh 렌더링 기반 추가",
+          "files": [
+            "Source/Editor/Details/DetailsPanel.cpp",
+            "Source/Editor/EditorControls/EditorControlsPanel.h",
+            "Source/Editor/Rendering/Outline.h",
+            "Source/Runtime/Asset/AssetManager.cpp",
+            "Source/Runtime/Asset/AssetManager.h",
+            "Source/Runtime/Asset/FbxImporter/FbxImporter.cpp"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "24e90daaa5723f4ecca8052ea9beaa58377489b7",
+          "title": "fix: StaticMesh 선택 목록에서 경로 없는 내부 렌더 메시 제외",
+          "files": [
+            "Source/Editor/Details/DetailsPanel.cpp",
+            "premake5.lua"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "1f21a69b13d338b748715297f1aa9189874c45db",
+          "title": "fix: FBX Skin 연결 기준으로 메시 분류 및 본 계층 수집",
+          "files": [
+            "Source/Runtime/Asset/AssetManager.cpp",
+            "Source/Runtime/Asset/FbxImporter/FbxImporter.cpp",
+            "Source/Runtime/Render/SkeletalMeshData.h"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "8b70ed42a743f19bf91052684ed69c22d41c6763",
+          "title": "fix: Details 패널 회전 및 문자열 편집 변경 감지 누락 수정",
+          "files": [
+            "Source/Editor/Details/DetailsPanel.cpp"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "bb9592c7693c82e9440371530251941e3d8dde32",
+          "title": "feat: FBX Static/SkeletalMesh 바이너리 Bake 및 캐시 로드 구현",
+          "files": [
+            "Source/Runtime/Asset/AssetManager.cpp",
+            "Source/Runtime/Asset/FbxImporter/FbxImporter.cpp",
+            "Source/Runtime/Asset/FbxImporter/FbxMeshBake.cpp",
+            "Source/Runtime/Asset/FbxImporter/FbxMeshBake.h"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "661f893315f06450874716e486a4e38743ad3944",
+          "title": "feat: SkeletalMesh 기본 에셋 설정 및 Details 선택 기능 추가",
+          "files": [
+            "Source/Editor/Details/DetailsPanel.cpp",
+            "Source/Runtime/Components/SkeletalMeshComponent.cpp",
+            "Source/Runtime/Components/SkeletalMeshComponent.h",
+            "Source/Runtime/Components/SkinnedMeshComponent.h"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "3326034c66ebb4ae1a0e211ba90688c9278f2c0c",
+          "title": "fix: 씬 로드 시 SkeletalMesh 포즈 및 렌더 리소스 재초기화",
+          "files": [
+            "Source/Runtime/Components/SkeletalMeshComponent.cpp",
+            "Source/Runtime/Components/SkeletalMeshComponent.h",
+            "Source/Runtime/Components/SkinnedMeshComponent.cpp",
+            "Source/Runtime/Components/SkinnedMeshComponent.h"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "9e51f6b649a7cc5489593c34949ae105f7c363e1",
+          "title": "feat: 뷰포트별 SkeletalMesh 표시 옵션 추가",
+          "files": [
+            "Source/Editor/Gizmo/Gizmo.h",
+            "Source/Editor/HitoriEd/EditorEngine.cpp",
+            "Source/Editor/Viewports/EditorViewportClient.cpp",
+            "Source/Editor/Viewports/EditorViewportClient.h",
+            "Source/Editor/Viewports/ViewportsPanel.cpp",
+            "Source/Editor/Viewports/ViewportsPanel.h"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "b0ac54c07acad7f4ae044a22d2032856d540bf74",
+          "title": "fix: 스키닝 변형에 맞춰 바운드와 BVH 갱신 및 피킹 동기화",
+          "files": [
+            "Source/Editor/Viewports/EditorViewportClient.cpp",
+            "Source/Runtime/Components/SkinnedMeshComponent.cpp"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "d074f35bcb87cce9f9671747f1f03cd4ba1b548b",
+          "title": "update: 초기 포즈 메시 공유 및 스키닝 BVH 지연 갱신",
+          "files": [
+            "Source/Runtime/Asset/AssetManager.cpp",
+            "Source/Runtime/Collision/Ray.cpp",
+            "Source/Runtime/Components/SkeletalMeshComponent.cpp",
+            "Source/Runtime/Components/SkinnedMeshComponent.cpp",
+            "Source/Runtime/Components/SkinnedMeshComponent.h",
+            "Source/Runtime/Math/BVH.h"
+          ],
+          "scope": "author_commit_on_work_branch"
+        },
+        {
+          "sha": "ffc66770315b25250cdae611a6dca54c6f5c7fd6",
+          "title": "update: Skeletal Mesh Viewer",
+          "files": [
+            "Source/Editor/ContentDrawer/ContentDrawerPanel.cpp",
+            "Source/Editor/ContentDrawer/ContentDrawerPanel.h",
+            "Source/Editor/HitoriEd/EditorEngine.cpp",
+            "Source/Editor/HitoriEd/EditorEngine.h",
+            "Source/Editor/SkeletalMeshViewer/SkeletalMeshViewerPanel.cpp",
+            "Source/Editor/SkeletalMeshViewer/SkeletalMeshViewerPanel.h"
+          ],
+          "scope": "author_commit_on_work_branch"
+        }
+      ],
+      "url": "https://github.com/dlrudgh07/Week10_team9",
+      "reference_url": "https://github.com/dlrudgh07/Week10_team9/tree/0a589f44546b949b927726637d3b3370d2de7d9e",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "verified_on_work_branches",
+      "work_branches": {
+        "feat/JYL-FBX-Import": "c0424178b6e64d393dc63448f827f1087239e4ed",
+        "feat/JYL-FBX-Mesh": "a46741e2a6ad63de78b65c937ff18dab5f589ebe",
+        "Jaeyong/skeletal-mesh-bake-integration-viewer": "ffc66770315b25250cdae611a6dca54c6f5c7fd6"
+      }
+    },
+    {
+      "week": 11,
+      "repository": "rurain7763/WEEK11TEAM3",
+      "head": "ad3df0507dc0a9e1704edd8626688232595e2374",
+      "branch": "main",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "decc2e715668fd3119bd88e4ac701faa9102d7eb",
+          "title": "feat: Skeletal Mesh Viewer에 Bone Weight 히트맵 추가",
+          "files": [
+            "Resources/Shader/UberLit.hlsl",
+            "Source/Editor/SkeletalMeshEditor/SkeletalMeshPreviewTab.cpp",
+            "Source/Editor/SkeletalMeshEditor/SkeletalMeshPreviewTab.h",
+            "Source/Runtime/Component/SkeletalMeshComponent.cpp",
+            "Source/Runtime/Component/SkeletalMeshComponent.h",
+            "Source/Runtime/Engine/PrimitiveSceneProxy.cpp",
+            "Source/Runtime/Engine/PrimitiveSceneProxy.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "55021b3d2fb0f4d89383be7793e610fbee84eb48",
+          "title": "feat: 애니메이션 역재생 시 AnimNotify 및 Exit Time 처리",
+          "files": [
+            "Source/Runtime/Animation/AnimNodes/AnimNode_SequencePlayer.cpp",
+            "Source/Runtime/Animation/AnimNodes/AnimNode_StateMachine.cpp",
+            "Source/Runtime/Animation/AnimSequenceBase.cpp",
+            "Source/Runtime/GameFramework/Actor/RootMotionTestActor.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "2c7ccaa4787ba3dbc0686eb5828201aaaaccbccb",
+          "title": "feat: Root Motion 및 AnimNotifyState 역재생",
+          "files": [
+            "Source/Runtime/Animation/AnimNodes/AnimNode_AssetPlayerBase.h",
+            "Source/Runtime/Animation/AnimNodes/AnimNode_Base.h",
+            "Source/Runtime/Animation/AnimNodes/AnimNode_SequencePlayer.cpp",
+            "Source/Runtime/Animation/AnimNodes/AnimNode_StateMachine.cpp",
+            "Source/Runtime/Animation/AnimSequence.cpp",
+            "Source/Runtime/Animation/AnimSequenceBase.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/rurain7763/WEEK11TEAM3",
+      "reference_url": "https://github.com/rurain7763/WEEK11TEAM3/tree/ad3df0507dc0a9e1704edd8626688232595e2374",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 12,
+      "repository": "Seokwon-Park/Techlab4_Week12_Team8",
+      "head": "65017d6d3a605102fd26e235b3d7a3fab3cd1282",
+      "branch": "main",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "c2326693f3017cd2337a8c549e016e31e78b5d30",
+          "title": "Feat: Mesh Emitter GPU 인스턴싱 및 개별 렌더링 전환 옵션 추가",
+          "files": [
+            "Resources/Shader/DecalShader.hlsl",
+            "Resources/Shader/MeshParticleInstancing.hlsli",
+            "Resources/Shader/StaticMeshGBufferShader.hlsl",
+            "Resources/Shader/UberLit.hlsl",
+            "Source/Runtime/Engine/ParticleSystemSceneProxy.cpp",
+            "Source/Runtime/Particles/ParticleEmitterInstances.cpp",
+            "Source/Runtime/Particles/ParticleHelper.h",
+            "Source/Runtime/Particles/TypeData/ParticleModuleTypeDataMesh.h",
+            "Source/Runtime/Render/MeshPassProcessor.cpp",
+            "Source/Runtime/Render/MeshPassProcessor.h",
+            "Source/Runtime/Render/RenderCommand.cpp",
+            "Source/Runtime/Render/RenderCommand.h",
+            "Source/Runtime/Render/RenderPacket.h",
+            "Source/Runtime/Render/RenderResourceManager.cpp",
+            "Source/Runtime/Render/RenderResourceManager.h",
+            "Source/Runtime/Render/Renderer.cpp",
+            "Source/Runtime/Render/Renderer.h",
+            "Source/Runtime/Render/SceneRenderer.cpp",
+            "Source/Runtime/Render/Shader.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "375b11072d70e87844cff781b91510fc093c3bc0",
+          "title": "fix: 덤프 작성을 사전 생성한 별도 스레드로 이동",
+          "files": [
+            "Source/Runtime/Launch/Windows/WindowsPlatformCrashContext.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "bc327a1e6b2358da50e13812f5e196724d4e0b17",
+          "title": "feat: Git 커밋 기반 소스 인덱싱 및 디버깅 시 소스 조회 구현",
+          "files": [
+            "PublishSymbols.bat",
+            "Scripts/GetGitSource.ps1",
+            "Scripts/GitSourceIndexing.md",
+            "Scripts/GitSourceTools.ps1",
+            "Scripts/IndexSources.ps1",
+            "Scripts/SetupGitSourceDebugging.ps1",
+            "Scripts/TestSourceIndexing.ps1"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "5cf9d51af691d68d258425569e15d8ad4f821bba",
+          "title": "fix: Source folder 방식 복원",
+          "files": [
+            "PublishSymbols.bat",
+            "Scripts/GetGitSource.ps1",
+            "Scripts/GitSourceIndexing.md",
+            "Scripts/GitSourceTools.ps1",
+            "Scripts/IndexSources.ps1",
+            "Scripts/SetupGitSourceDebugging.ps1",
+            "Scripts/SourceIndexing.md",
+            "Scripts/TestSourceIndexing.ps1"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/Seokwon-Park/Techlab4_Week12_Team8",
+      "reference_url": "https://github.com/Seokwon-Park/Techlab4_Week12_Team8/tree/65017d6d3a605102fd26e235b3d7a3fab3cd1282",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 13,
+      "repository": "gusdldi300/Techlab4_Week13_Team9",
+      "head": "3c764a19c67f82a5e4837e5ccc8a1e6f6588e5c0",
+      "branch": "main",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "da0d10c7b52473ef5cc8981884d8c12a36a0fdf8",
+          "title": "feat: Physics Asset 에디터 및 에셋 기반 래그돌 구현",
+          "files": [
+            "DefaultProject/Content/FBX/Sonic_SadIdle/Sonic_SadIdle.fbx.bin.physicsasset",
+            "Source/Editor/AssetEditor/AssetEditor.cpp",
+            "Source/Editor/AssetEditor/AssetEditor.h",
+            "Source/Editor/AssetEditor/EditorManager.cpp",
+            "Source/Editor/AssetEditor/EditorManager.h",
+            "Source/Editor/ContentDrawer/ContentDrawerPanel.cpp",
+            "Source/Editor/Details/DetailsPanel.cpp",
+            "Source/Editor/KurisuEd/EditorEngine.cpp",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditModel.cpp",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditModel.h",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditor.cpp",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditor.h",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditorTab.cpp",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditorTab.h",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetPreview.cpp",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetPreview.h",
+            "Source/Editor/SkeletalMeshEditor/SkeletalMeshEditor.cpp",
+            "Source/Editor/SkeletalMeshEditor/SkeletalMeshEditor.h",
+            "Source/Editor/SkeletalMeshEditor/SkeletalMeshEditorTab.cpp",
+            "Source/Editor/SkeletalPreviewEditor/SkeletalPreviewViewportPanel.cpp",
+            "Source/Editor/SkeletalPreviewEditor/SkeletalPreviewViewportPanel.h",
+            "Source/Editor/Viewports/LevelEditorViewport.cpp",
+            "Source/Runtime/Asset/AssetManager.cpp",
+            "Source/Runtime/Components/SkeletalMeshComponent.cpp",
+            "Source/Runtime/Components/SkeletalMeshComponent.h",
+            "Source/Runtime/Physics/BodyInstance.cpp",
+            "Source/Runtime/Physics/BodyInstance.h",
+            "Source/Runtime/Physics/HardcodedRagdoll.cpp",
+            "Source/Runtime/Physics/HardcodedRagdoll.h",
+            "Source/Runtime/Physics/PhysicsAsset.cpp",
+            "Source/Runtime/Physics/PhysicsAsset.h",
+            "Source/Runtime/Physics/PhysicsAssetFile.cpp",
+            "Source/Runtime/Physics/PhysicsAssetFile.h",
+            "Source/Runtime/Physics/PhysicsAssetInstance.cpp",
+            "Source/Runtime/Physics/PhysicsAssetInstance.h",
+            "Source/Runtime/Physics/PhysicsConstraintTemplate.cpp",
+            "Source/Runtime/Physics/PhysicsScene_PhysX.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "f219508cfa14829f3ed89a458e893105d8db8ea4",
+          "title": "feat: Physics Asset 자동 생성 및 바디 편집 추가",
+          "files": [
+            "Setup/Tests/PhysicsAssetGenerationChecks.cpp",
+            "Setup/Tests/PhysicsAssetJitterProbe.cpp",
+            "Setup/Tests/PhysicsAssetMaterialChecks.cpp",
+            "Source/Editor/AssetEditor/EditorManager.cpp",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditModel.cpp",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditModel.h",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditor.cpp",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditor.h",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditorTab.cpp",
+            "Source/Runtime/Physics/BodySetup.cpp",
+            "Source/Runtime/Physics/BodySetup.h",
+            "Source/Runtime/Physics/PhysicsAssetBuilder.cpp",
+            "Source/Runtime/Physics/PhysicsAssetBuilder.h",
+            "Source/Runtime/Physics/PhysicsAssetFile.cpp",
+            "Source/Runtime/Physics/PhysicsAssetInstance.cpp",
+            "Source/Runtime/Physics/PhysicsCore.cpp",
+            "Source/Runtime/Physics/PhysicsCore.h",
+            "Source/Runtime/Physics/RagdollStats.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "3cf1f7f2d9fda90146568d85976d419133cc4d2c",
+          "title": "feat: 관절 제한 시각화를 Swing 원뿔과 Twist 부채꼴로 개선",
+          "files": [
+            "DefaultProject/Content/FBX/Kurisu_Idle/Kurisu_Idle.fbx.bin.physicsasset",
+            "DefaultProject/Content/FBX/Sonic_HeadHit/Sonic_HeadHit.fbx.bin.physicsasset",
+            "DefaultProject/Content/FBX/Sonic_Running/Sonic_Running.fbx.bin.physicsasset",
+            "Setup/Tests/PhysicsAssetConstraintVisualChecks.cpp",
+            "Setup/Tests/RunPhysicsAssetGrabChecks.ps1",
+            "Source/Editor/PhysicsAssetEditor/PhysicsAssetEditor.cpp",
+            "Source/Runtime/Render/LineBatcher.cpp",
+            "Source/Runtime/Render/LineBatcher.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "e7427cacd0a6d635dd51986766659a71032f4811",
+          "title": "feat: 래그돌 데모 씬 추가 및 종료 시 크래시 수정",
+          "files": [
+            "DefaultProject/Content/FBX/Sonic_Running/Sonic_Running.fbx.bin.physicsasset",
+            "Setup/Build/premake5.lua",
+            "Setup/Tests/PhysicsAssetLifetimeChecks.cpp",
+            "Setup/Tests/RagdollDemoChecks.cpp",
+            "Setup/Tests/RunRagdollDemoChecks.ps1",
+            "Source/Runtime/Components/PrimitiveComponent.cpp",
+            "Source/Runtime/Components/SkeletalMeshComponent.cpp",
+            "Source/Runtime/Components/SkeletalMeshComponent.h",
+            "Source/Runtime/GameFramework/Actor/RagdollDemoActor.cpp",
+            "Source/Runtime/GameFramework/Actor/RagdollDemoActor.h",
+            "Source/Runtime/Input/GameKeyboardInput.h",
+            "Source/Runtime/Physics/PhysicsAsset.cpp",
+            "Source/Runtime/Physics/PhysicsAssetInstance.cpp",
+            "Source/Runtime/Physics/PhysicsAssetInstance.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/gusdldi300/Techlab4_Week13_Team9",
+      "reference_url": "https://github.com/gusdldi300/Techlab4_Week13_Team9/tree/3c764a19c67f82a5e4837e5ccc8a1e6f6588e5c0",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 14,
+      "repository": "Y0ngjun/GTL4WEEK14TEAM1",
+      "head": "2c07ec7510e0bb6b70c1d48cbffd9a9d16f0a86c",
+      "branch": "main",
+      "private": false,
+      "evidence": [
+        {
+          "sha": "8a729219770503d611b561446fe82365a688e8bb",
+          "title": "feat: Landscape 다중 서브섹션 및 거리 기반 LOD 지원",
+          "files": [
+            "EngineResources/Shaders/VF_Landscape.hlsli",
+            "Source/Editor/Rendering/OutLineRenderer.cpp",
+            "Source/Editor/Rendering/OutLineRenderer.h",
+            "Source/Editor/Viewports/ViewportToolbar.cpp",
+            "Source/Runtime/Landscape/LandscapeComponent.h",
+            "Source/Runtime/Landscape/LandscapeComponentSceneProxy.cpp",
+            "Source/Runtime/Landscape/LandscapeComponentSceneProxy.h",
+            "Source/Runtime/Landscape/LandscapeProxy.cpp",
+            "Source/Runtime/Landscape/LandscapeProxy.h",
+            "Source/Runtime/Landscape/LandscapeRender.cpp",
+            "Source/Runtime/Landscape/LandscapeRender.h",
+            "Source/Runtime/Landscape/LandscapeVertexFactory.cpp",
+            "Source/Runtime/Landscape/LandscapeVertexFactory.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "e3ced9e122cdbc7db7c8c6f41030862b1d449109",
+          "title": "update: LOD 수정",
+          "files": [
+            "EngineResources/Shaders/VF_Landscape.hlsli",
+            "Source/Runtime/Landscape/LandscapeComponentSceneProxy.cpp",
+            "Source/Runtime/Landscape/LandscapeComponentSceneProxy.h",
+            "Source/Runtime/Landscape/LandscapeHeightmap.cpp",
+            "Source/Runtime/Landscape/LandscapeHeightmap.h",
+            "Source/Runtime/Landscape/LandscapeProxy.cpp",
+            "Source/Runtime/Landscape/LandscapeProxy.h",
+            "Source/Runtime/Landscape/LandscapeRender.cpp",
+            "Source/Runtime/Landscape/LandscapeRender.h",
+            "Source/Runtime/Landscape/LandscapeVertexFactory.cpp",
+            "Source/Runtime/Landscape/LandscapeVertexFactory.h",
+            "Source/Runtime/Render/MeshPassProcessor.cpp",
+            "Source/Runtime/Render/MeshPassProcessor.h",
+            "Source/Runtime/Render/RenderPacket.h",
+            "Source/Runtime/Render/Renderer.cpp",
+            "Source/Runtime/Render/Renderer.h",
+            "Source/Runtime/Render/SceneRenderer.cpp",
+            "Source/Runtime/Render/ShadowSetup.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "bcd1de49f7190e02853408cfea633ba8eafd3a22",
+          "title": "feat: DDA 기반 Landscape 클릭 피킹 구현",
+          "files": [
+            "Source/Runtime/Collision/Ray.cpp",
+            "Source/Runtime/Collision/Ray.h",
+            "Source/Runtime/Components/PrimitiveComponent.h",
+            "Source/Runtime/Engine/World.cpp",
+            "Source/Runtime/Engine/World.h",
+            "Source/Runtime/Landscape/LandscapeComponent.cpp",
+            "Source/Runtime/Landscape/LandscapeComponent.h",
+            "Source/Runtime/Landscape/LandscapePicking.cpp",
+            "Source/Runtime/Landscape/LandscapePicking.h"
+          ],
+          "scope": "selected_diff_static_analysis"
+        },
+        {
+          "sha": "f646d26415c33d161331815ee8d577f08d1df406",
+          "title": "feat: Landscape 청크 및 드로우 콜 통계 추가",
+          "files": [
+            "Source/Editor/Viewports/ViewportShowMenu.cpp",
+            "Source/Editor/Viewports/ViewportsPanel.cpp",
+            "Source/Runtime/Core/StatOverlay.cpp",
+            "Source/Runtime/Core/StatOverlay.h",
+            "Source/Runtime/Landscape/LandscapeComponentSceneProxy.h",
+            "Source/Runtime/Render/Renderer.cpp",
+            "Source/Runtime/Render/Renderer.h",
+            "Source/Runtime/Render/SceneRenderData.h",
+            "Source/Runtime/Render/SceneRenderer.cpp"
+          ],
+          "scope": "selected_diff_static_analysis"
+        }
+      ],
+      "url": "https://github.com/Y0ngjun/GTL4WEEK14TEAM1",
+      "reference_url": "https://github.com/Y0ngjun/GTL4WEEK14TEAM1/tree/2c07ec7510e0bb6b70c1d48cbffd9a9d16f0a86c",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    },
+    {
+      "week": 15,
+      "repository": "minggong222/Techlab4_Week15_Team2",
+      "head": "fe6dac69a0d9a99aab1c778749f81ed4d5e3f5e4",
+      "branch": "main",
+      "private": true,
+      "evidence": [
+        {
+          "sha": "fd597b99ddd809d5af1abfa41bfb643170fdadf0",
+          "title": "feat: 로봇 돌진 베기와 락온 전투 시스템 구현",
+          "files": [
+            "Source/Runtime/Components/MechaLockOnComponent.cpp",
+            "Source/Runtime/Components/MechaCombatComponent.h",
+            "Source/Runtime/Components/MechaMovementComponent.cpp"
+          ],
+          "scope": "browser_diff_partial_large_files_collapsed"
+        },
+        {
+          "sha": "7ae787f39f4e33ef8c3036aec34d8ab9398308d3",
+          "title": "feat: 거점 점령 보상에 메카 강하 컷신 연동",
+          "files": [
+            "Source/Runtime/Gameplay/Animation/MechaAnimInstance.cpp",
+            "Source/Runtime/Script/LuaBindingsGameplay.cpp"
+          ],
+          "scope": "browser_diff_partial_large_files_collapsed"
+        },
+        {
+          "sha": "4fc22245906e0cfc5027081d7aa6143595894b39",
+          "title": "feat: 메카 AC6 이동 연출 및 3단계 충전 검기 구현",
+          "files": [],
+          "scope": "browser_commit_list"
+        },
+        {
+          "sha": "cce76bfd22b31ff0e7e08712eebbaaeb602d9176",
+          "title": "feat: 메카 전투 HUD 개선 및 조준·적중 피드백 추가",
+          "files": [],
+          "scope": "browser_commit_list"
+        },
+        {
+          "sha": "1f75fc9c78f63ec14da9ea570dbe2a6c3cc50edb",
+          "title": "fix: 적 장애물 회피 개선 및 메카 탑승 후 증원 조정",
+          "files": [],
+          "scope": "browser_commit_list"
+        }
+      ],
+      "url": "https://github.com/minggong222/Techlab4_Week15_Team2",
+      "reference_url": "https://github.com/minggong222/Techlab4_Week15_Team2/tree/fe6dac69a0d9a99aab1c778749f81ed4d5e3f5e4",
+      "author": "VirtualExplorer7613",
+      "assessed_on": "2026-12-09",
+      "attribution_status": "selected_contributions_verified"
+    }
+  ]
+}
